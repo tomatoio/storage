@@ -49,7 +49,7 @@
 "imageUrl": "https://s1.aigei.com/src/img/jpg/e9/e9fd6a7e5e1345a2944549c310bff774.jpg?imageMogr2/auto-orient/thumbnail/!282x282r/gravity/Center/crop/282x282/quality/85/%7CimageView2/2/w/282&e=2051020800&token=P7S2Xpzfz11vAkASLTkfHN7Fw-oOZBecqeJaxypL:qhbL036eisxLLVr3RYPBOsALsdM=",
 "actionType": "url",
 "targetUrl": "https://example.com/activity",
-"position": 3,
+"position": 6,
 "openMode": "in_app",
 "enabled": true
 },
