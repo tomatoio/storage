@@ -10,6 +10,14 @@
 "platform": "mobile"
 },
 {
+"id": "category-003",
+"placement": "category_masonry",
+"imageUrl": "https://www.bowumi.com/wp-content/uploads/tupianbd/0/253/2680245653/3072569244.jpg",
+"targetUrl": "https://example.com/activity/1",
+"accessibilityLabel": "热门小说推荐",
+"platform": "mobile"
+},
+{
 "id": "category-002",
 "placement": "category_masonry",
 "imageUrl": "https://www.bowumi.com/wp-content/uploads/tupianbd/2/253/3968619070/591924046.jpg",
